@@ -1,0 +1,251 @@
+body{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;
+    padding: 20px;
+    background-color: rgb(123, 185, 185);
+    margin: 0;
+}
+
+main{
+    margin-bottom: 70px;
+}
+
+h1{
+    font-size: 40px;
+    color: rgb(7, 8, 8)
+}
+
+button {
+    background-color: #1e1818;
+    padding: 15px 20px;
+    border-radius: 9px;
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    color: rgb(123, 185, 185);
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+article{
+    margin-bottom: 40px;
+}
+
+.Main_menu{
+    border: 3px solid black;
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: rgba(255, 255, 255, 0.659);
+}
+
+.Main_menu-link_active {
+    font-weight: bold;
+}
+
+.Main_menu li:hover,
+.SocialMedia a:hover {
+    display: inline-block;
+    background-color: #97e0a0; 
+    color: #bf1111; 
+    cursor: pointer; 
+    transition: background-color 0.3s ease; 
+}
+
+button:hover,
+.product_button:hover {
+    background-color: #333333;      
+    color: #ffffff;                 
+    box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+    transition: 
+        background-color 0.2s ease,
+}
+
+.good_img:hover{
+    border: 2px solid #ff6b6b; 
+}
+
+.product:hover{
+    cursor: pointer;
+    border: 2px solid blue
+}
+
+footer{
+    border: 2px солид black;
+    background-color: rgba(255, 255, 255, 0.659);
+    border-radius: 8px;
+    padding: 5px;
+}
+
+
+
+.catalog_title {
+    text-align: center;
+}
+
+.catalog_section {
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.catalog_subtitle {
+    margin-bottom: 20px;
+}
+
+/* flex‑сетка */
+.catalog_grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* карточка товара */
+.product {
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 2px solid #252525;
+    padding: 10px;
+    /* ширина в процентах + максимум в пикселях */
+    flex: 0 1 calc(25% - 20px); /* примерно 4 в ряд на больших экранах */
+    max-width: 260px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.product_image {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.product_title {
+    margin: 10px 0 5px;
+    font-size: 20px;
+}
+
+.product_description {
+    margin: 0 0 10px;
+    font-size: 16px;
+}
+
+.product_price {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.product_button {
+    margin-top: auto;
+    font-size: 20px;
+}
+
+/* АДАПТАЦИИ */
+
+@media (max-width: 992px) {
+
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Main_menu ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-left: 0;
+        margin: 0;
+    }
+
+    .Main_menu li {
+        list-style: none;
+    }
+
+    .Main_menu a {
+        display: block;
+        padding: 8px 12px;
+    }
+
+    .product {
+        flex: 0 1 calc(45% - 20px);
+        max-width: none; 
+    }
+}
+
+/* Мобильные  */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+        font-size: 20px;
+    }
+
+    header {
+        align-items: flex-start;
+    }
+
+    .Main_menu ul {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .Main_menu a {
+        text-align: center;
+        border-top: 1px solid rgba(0,0,0,0.1);
+    }
+
+    .product {
+        flex: 0 1 100%;
+    }
+
+    .catalog_title {
+        font-size: 28px;
+    }
+
+    .catalog_subtitle {
+        font-size: 22px;
+    }
+
+    footer {
+        text-align: center;
+    }
+}
+
+.catalog-filter {
+    background-color: rgba(255, 255, 255, 0.7);
+    border: 2px solid black;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 20px;
+}
+
+.catalog-filter_title {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+}
+
+.catalog-filter_label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.catalog-filter input[type="checkbox"],
+.catalog-filter input[type="radio"],
+.catalog-filter select {
+    margin: 5px 8px 5px 0;
+    padding: 5px;
+    transition: 0.2s;
+}
+
+.catalog-filter input[type="text"]:focus,
+.catalog-filter input[type="email"]:focus,
+.catalog-filter select:focus {
+    outline: 2px solid #3b8f8f;
+    outline-offset: 2px;
+}
+
+.catalog-filter select:hover,
+.catalog-filter input:hover {
+    cursor: pointer;
+}
+

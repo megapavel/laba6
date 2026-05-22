@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeniniJeans – Каталог</title>
+    <link rel="stylesheet" href="shop_laba1.css">
+</head>
+<body>
+    <header>
+        <img 
+            src="logo_main.webp" 
+            alt="logo" 
+            width="250"
+        >
+
+        <nav class="Main_menu">
+            <ul>
+                <li><a href="shop_laba1.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="shop_laba3.html">О нас</a></li>
+                <li><a href="#">Контакты</a></li>
+                <li><a href="#">Корзина</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="catalog">
+        <h1 class="catalog_title">
+            Магазин BenoniJeans – Каталог
+        </h1>
+
+        <section class="catalog_section">
+            <h2 class="catalog_subtitle">
+                Популярные товары
+            </h2>
+
+            <form class="catalog-filter">
+                <h3 class="catalog-filter_title">Фильтр товаров</h3>
+
+                <span>Категория:</span>
+
+                <label class="catalog-filter_label">
+                    <input type="checkbox" name="category" value="jeans">
+                    Джинсы
+                </label>
+
+                <label class="catalog-filter_label">
+                    <input type="checkbox" name="category" value="top">
+                    Топы
+                </label>
+
+                <label class="catalog-filter_label">
+                    <input type="checkbox" name="category" value="skirt">
+                    Юбки
+                </label>
+                
+
+                <label class="catalog-filter_label">
+                    Бренд:
+                    <input type="radio" name="brand"> Benoni
+                    <input type="radio" name="brand"> Befree
+                </label>
+
+                <label class="catalog-filter_label">
+                    Сортировка:
+                    <select class="catalog-filter_select">
+                        <option>По умолчанию</option>
+                        <option>По возрастанию цены</option>
+                        <option>По убыванию цены</option>
+                        <option>По названию</option>
+                    </select>
+                </label>
+            </form>
+            
+            <div class="catalog_grid">
+                <!-- Товар 1 -->
+                <article class="catalog_item product">
+                    <a href="product.html">
+                        <img class="good_img product_image"
+                            src="https://cdn-img.thepoizon.ru/pro-img/cut-img/20250423/43a544fa552348e592bb62e6d04703d1.png?x-oss-process=image/format,webp/resize,w_800" 
+                            alt="tovar1"
+                        >
+                    </a>
+
+                    <p class="product_title">
+                        <b>SUNSUNTOWN Платье без рукавов</b>
+                    </p>
+
+                    <p class="product_description">
+                        <i>Полиамид, вискоза. Умеренная толщина, летний сезон.</i>
+                    </p>
+
+                    <p class="product_price"><b>4979 руб.</b></p>
+
+                    <button class="product_button">Добавить в корзину</button>
+                </article>
+
+                <!-- Товар 2 -->
+                <article class="catalog_item product">
+                    <img class="good_img product_image"
+                        src="https://a.lmcdn.ru/img600x866/M/P/MP002XW0NON2_23308054_1_v1.jpeg" 
+                        alt="tovar2"
+                    >
+
+                    <p class="product_title">
+                        <b>Шорты Befree</b>
+                    </p>
+
+                    <p class="product_description">
+                        <i>Текстиль, хлопок 100%. Длина 65 см, мульти‑сезон.</i>
+                    </p>
+
+                    <p class="product_price"><b>438 руб.</b></p>
+
+                    <button class="product_button">Добавить в корзину</button>
+                </article>
+
+                <!-- Товар 3 -->
+                <article class="catalog_item product">
+                    <img class="good_img product_image"
+                        src="tovar_3.webp" 
+                        alt="Джинсы прямые женские"
+                    >
+
+                    <p class="product_title">
+                        <b>BenoniJeans Прямые джинсы</b>
+                    </p>
+
+                    <p class="product_description">
+                        <i>Плотный деним, средняя посадка, классический синий.</i>
+                    </p>
+
+                    <p class="product_price"><b>2 990 руб.</b></p>
+
+                    <button class="product_button">Добавить в корзину</button>
+                </article>
+
+                <!-- Товар 4 -->
+                <article class="catalog_item product">
+                    <img class="good_img product_image"
+                        src="tovar_4.webp" 
+                        alt="Укороченный топ"
+                    >
+
+                    <p class="product_title">
+                        <b>Укороченный топ Benoni</b>
+                    </p>
+
+                    <p class="product_description">
+                        <i>Эластичный трикотаж, комфортная посадка, базовый цвет.</i>
+                    </p>
+
+                    <p class="product_price"><b>1 199 руб.</b></p>
+
+                    <button class="product_button">Добавить в корзину</button>
+                </article>
+
+                <!-- Товар 5 -->
+                <article class="catalog_item product">
+                    <img class="good_img product_image"
+                        src="tovar_5.webp" 
+                        alt="Юбка миди джинсовая"
+                    >
+
+                    <p class="product_title">
+                        <b>Юбка миди джинсовая</b>
+                    </p>
+
+                    <p class="product_description">
+                        <i>Прямая юбка миди, плотный деним, разрез спереди.</i>
+                    </p>
+
+                    <p class="product_price"><b>2 590 руб.</b></p>
+
+                    <button class="product_button">Добавить в корзину</button>
+                </article>
+
+                <!-- Товар 6 -->
+                <article class="catalog_item product">
+                    <img class="good_img product_image"
+                        src="tovar_6.webp" 
+                        alt="Джинсовая куртка oversize"
+                    >
+
+                    <p class="product_title">
+                        <b>Джинсовая куртка oversize</b>
+                    </p>
+
+                    <p class="product_description">
+                        <i>Свободный крой, выбеленный деним, удобно для слоёв.</i>
+                    </p>
+
+                    <p class="product_price"><b>3 990 руб.</b></p>
+
+                    <button class="product_button">Добавить в корзину</button>
+                </article>
+
+                <!-- Товар 7 -->
+                <article class="catalog_item product">
+                    <img class="good_img product_image"
+                        src="tovar_7.jpg" 
+                        alt="Джинсовый комбинезон"
+                    >
+
+                    <p class="product_title">
+                        <b>Джинсовый комбинезон</b>
+                    </p>
+
+                    <p class="product_description">
+                        <i>Прямой силуэт, регулируемые бретели, хлопок 100%.</i>
+                    </p>
+
+                    <p class="product_price"><b>4 490 руб.</b></p>
+
+                    <button class="product_button">Добавить в корзину</button>
+                </article>
+
+                <!-- Товар 8 -->
+                <article class="catalog_item product">
+                    <img class="good_img product_image"
+                        src="tovar_8.webp" 
+                        alt="Свитшот с принтом"
+                    >
+
+                    <p class="product_title">
+                        <b>Свитшот Benoni с принтом</b>
+                    </p>
+
+                    <p class="product_description">
+                        <i>Мягкий футер, свободная посадка, актуальный принт.</i>
+                    </p>
+
+                    <p class="product_price"><b>1 790 руб.</b></p>
+
+                    <button class="product_button">Добавить в корзину</button>
+                </article>
+
+                <!-- Товар 9 -->
+                <article class="catalog_item product">
+                    <img class="good_img product_image"
+                        src="tovar_9.webp" 
+                        alt="Джинсы с завышенной талией"
+                    >
+
+                    <p class="product_title">
+                        <b>Джинсы с завышенной талией</b>
+                    </p>
+
+                    <p class="product_description">
+                        <i>Высокая посадка, зауженный низ, плотный деним.</i>
+                    </p>
+
+                    <p class="product_price"><b>3 290 руб.</b></p>
+
+                    <button class="product_button">Добавить в корзину</button>
+                </article>
+
+                <!-- Товар 10 -->
+                <article class="catalog_item product">
+                    <img class="good_img product_image"
+                        src="tovar_10.webp" 
+                        alt="Рубашка джинсовая"
+                    >
+
+                    <p class="product_title">
+                        <b>Рубашка джинсовая Benoni</b>
+                    </p>
+
+                    <p class="product_description">
+                        <i>Классическая рубашка, прямой крой, застёжка на пуговицы.</i>
+                    </p>
+
+                    <p class="product_price"><b>2 390 руб.</b></p>
+
+                    <button class="product_button">Добавить в корзину</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a   href="#" style="font-weight: bold;"> 8-666-666-66-66</a>
+
+        <p style="color: #252525;">
+            &copy; 2026. Все права защищены
+        </p>
+
+        <p class="SocialMedia">
+            Соцсети:
+            <a href="#">Вконтакте</a> |
+            <a href="#">gmail</a> 
+        </p>
+    </footer>    
+</body>
+</html>

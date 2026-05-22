@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeniniJeans</title>
+    <link rel="stylesheet" href="shop_laba3.css">
+</head>
+<body>
+    <header>
+        <img 
+            src="logo_main.webp" 
+            alt="logo" 
+            width="250"
+        >
+
+         <nav class="Main_menu">
+            <ul>
+                <li><a href="shop_laba1.html">Главная</a></li>
+                <li><a href="#">Каталог</a></li>
+                <li><a href="#">О нас</a></li>
+                <li><a href="#">Контакты</a></li>
+                <li><a href="#">Корзина</a></li>
+            </ul>
+        </nav>
+    
+    </header>
+
+        <section>
+            <h2>
+                Способы оплаты
+            </h2>
+            <div class="payment-container">
+                <div class="payment-item">
+                    <img src="visa.png"  class="payment-icon">
+                    <p>Оплата картой Visa.</p>
+                </div>
+                <div class="payment-item">
+                    <img src="mastercard.png"  class="payment-icon">
+                    <p>Оплата картой Mastercard.</p>
+                </div>
+                <div class="payment-item">
+                    <img src="PayPal_logo.svg.png" class="payment-icon">
+                    <p>Оплата через PayPal. </p>
+                </div>
+            </div>
+        </section>
+
+
+        <section >
+        <h2>Стоимость доставки</h2>
+        <table id="delivery-table">
+            <thead>
+            <tr>
+                <th>Регион/Способ доставки</th>
+                <th>Срок доставки</th>
+                <th>Стоимость</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Москва (курьерская доставка)</td>
+                <td>1–2 дня</td>
+                <td>300 руб.</td>
+            </tr>
+            <tr>
+                <td>Московская область (курьерская доставка)</td>
+                <td>2–3 дня</td>
+                <td>500 руб.</td>
+            </tr>
+            <tr>
+                <td>Регионы РФ (Почта России)</td>
+                <td>5–10 дней</td>
+                <td>450 руб.</td>
+            </tr>
+            <tr>
+                <td>Регионы РФ (СДЭК)</td>
+                <td>3–7 дней</td>
+                <td>600 руб.</td>
+            </tr>
+            <tr>
+                <td>Самовывоз (пункт выдачи)</td>
+                <td>Мгновенно (при наличии)</td>
+                <td>Бесплатно</td>
+            </tr>
+            </tbody>
+        </table>
+        </section>
+
+       <section class="contact-section">
+            <h2>Обратная связь</h2>
+            <form class="contact-form" action="#" method="post" novalidate>
+                <label for="name">Имя</label>
+                <input type="text" id="name" name="name" required placeholder="Ваше имя">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+
+                <label for="subject">Тема</label>
+                <input type="text" id="subject" name="subject" placeholder="Тема сообщения">
+
+                <label for="message">Сообщение</label>
+                <textarea id="message" name="message" rows="4" required placeholder="Ваше сообщение..."></textarea>
+
+                <button type="submit" class="btn-submit">Отправить</button>
+            </form>
+        </section>
+
+
+
+    <footer>
+        <a   href="#" style="font-weight: bold;"> 8-666-666-66-66</a>
+
+        <p style="color: #252525;">
+            &copy; 2026. Все права защищены
+        </p>
+
+        <p class="SocialMedia">
+            Соцсети:
+            <a href="#">Вконтакте</a> |
+            <a href="#">gmail</a> 
+        </p>
+    </footer>    
+</body>
+</html>
